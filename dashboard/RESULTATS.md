@@ -1,126 +1,126 @@
 # Arène des bots
 
-_Mis à jour le 11/12 01:15 UTC · 50 € virtuels par bot · argent fictif_
+_Mis à jour le 11/12 16:45 UTC · 50 € virtuels par bot · argent fictif_
 
 | # | Bot | Équipe | Capital | Gain | PV | Trades | Pire chute | Statut |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| 1 | #69 Parier sur la baisse et garder (BTC) (témoin) | Cryptos principales | 68.14 € | +36.3 % | ∞ | 0 | 8.9 % | vivant |
-| 2 | #76 Parier sur la baisse et garder (XRP) (témoin) | Altcoins | 67.84 € | +35.7 % | ∞ | 0 | 9.3 % | vivant |
-| 3 | #233 Élan ↓ 🎓 (SOL) | Cryptos principales | 61.35 € | +22.7 % | 145 | 9 | 9.9 % | vivant |
-| 4 | #273 Élan ↓ 🎓 (SOL) | Cryptos principales | 57.60 € | +15.2 % | 18 | 7 | 13.9 % | vivant |
-| 5 | #90 Parier sur la baisse et garder (WTI) (témoin) | Matières premières | 57.39 € | +14.8 % | ∞ | 0 | 7.9 % | vivant |
-| 6 | #171 Élan ↓ 🎓 (ETH) | Cryptos principales | 55.49 € | +11.0 % | 87 | 14 | 14.6 % | vivant |
-| 7 | #282 Élan ↓ 🎓 (SOL) | Cryptos principales | 55.20 € | +10.4 % | 122 | 4 | 9.5 % | vivant |
+| 1 | #76 Parier sur la baisse et garder (XRP) (témoin) | Altcoins | 68.52 € | +37.0 % | ∞ | 0 | 9.3 % | vivant |
+| 2 | #69 Parier sur la baisse et garder (BTC) (témoin) | Cryptos principales | 68.45 € | +36.9 % | ∞ | 0 | 8.9 % | vivant |
+| 3 | #233 Élan ↓ 🎓 (SOL) | Cryptos principales | 62.95 € | +25.9 % | 145 | 9 | 9.9 % | vivant |
+| 4 | #90 Parier sur la baisse et garder (WTI) (témoin) | Matières premières | 59.10 € | +18.2 % | ∞ | 0 | 7.9 % | vivant |
+| 5 | #273 Élan ↓ 🎓 (SOL) | Cryptos principales | 59.10 € | +18.2 % | 18 | 7 | 13.9 % | vivant |
+| 6 | #171 Élan ↓ 🎓 (ETH) | Cryptos principales | 56.06 € | +12.1 % | 87 | 14 | 14.6 % | vivant |
+| 7 | #112 Élan ↓ 🎓 (ETH) | Cryptos principales | 55.34 € | +10.7 % | 57 | 17 | 11.4 % | vivant |
 | 8 | #267 Élan ↓ (DOT) | Altcoins | 55.12 € | +10.2 % | 110 | 4 | 13.5 % | vivant |
-| 9 | #78 Élan ↓ (DOT) | Altcoins | 54.83 € | +9.7 % | 41 | 12 | 12.5 % | vivant |
-| 10 | #112 Élan ↓ 🎓 (ETH) | Cryptos principales | 54.77 € | +9.5 % | 57 | 17 | 11.4 % | vivant |
-| 11 | #162 Élan ↓ (ARGENT) | Matières premières | 54.69 € | +9.4 % | 47 | 15 | 9.2 % | vivant |
-| 12 | #166 Élan ↓ 🎓 (ETH) | Cryptos principales | 54.45 € | +8.9 % | 96 | 13 | 11.4 % | vivant |
-| 13 | #265 Élan ↓ (XRP) | Altcoins | 54.34 € | +8.7 % | 101 | 2 | 10.9 % | vivant |
-| 14 | #281 Élan ↓ (DOT) | Altcoins | 54.14 € | +8.3 % | 92 | 4 | 9.8 % | vivant |
-| 15 | #293 Élan ↓ (DOT) | Altcoins | 54.04 € | +8.1 % | 100 | 3 | 12.5 % | vivant |
-| 16 | #83 Parier sur la baisse et garder (SPY) (témoin) | Actions | 54.02 € | +8.0 % | ∞ | 0 | 6.1 % | vivant |
-| 17 | #227 Cassure de plus haut ↓ (LINK) | Altcoins | 53.53 € | +7.1 % | 115 | 8 | 10.4 % | vivant |
-| 18 | #226 Élan ↓ (ARGENT) | Matières premières | 53.53 € | +7.1 % | 79 | 7 | 9.2 % | vivant |
-| 19 | #215 Élan ↓ 🎓 (ARGENT) | Matières premières | 53.28 € | +6.6 % | 80 | 8 | 9.9 % | vivant |
-| 20 | #278 Élan ↓ 🎓 (ETH) | Cryptos principales | 53.12 € | +6.2 % | 106 | 6 | 8.2 % | vivant |
-| 21 | #268 Élan ↓ 🎓 (SOL) | Cryptos principales | 52.96 € | +5.9 % | 42 | 11 | 12.5 % | vivant |
-| 22 | #181 Élan ↓ 🎓 (ETH) | Cryptos principales | 52.92 € | +5.8 % | 44 | 13 | 11.0 % | vivant |
-| 23 | #280 Élan ↓ 🎓 (SOL) | Cryptos principales | 52.89 € | +5.8 % | 54 | 11 | 11.6 % | vivant |
-| 24 | #262 Élan ↓ 🎓 (ETH) | Cryptos principales | 52.84 € | +5.7 % | 95 | 6 | 11.4 % | vivant |
-| 25 | #243 Cassure de plus haut 🎓 (TSLA) | Actions | 52.77 € | +5.5 % | 128 | 1 | 3.0 % | vivant |
-| 26 | #291 Élan ↓ 🎓 (SOL) | Cryptos principales | 52.63 € | +5.3 % | 64 | 9 | 11.6 % | vivant |
-| 27 | #260 Élan ↓ (DOT) | Altcoins | 52.52 € | +5.0 % | 64 | 6 | 11.1 % | vivant |
-| 28 | #237 Élan ↓ 🎓 (ETH) | Cryptos principales | 52.34 € | +4.7 % | 78 | 9 | 10.0 % | vivant |
-| 29 | #271 Élan ↓ 🎓 (ADA) | Altcoins | 52.25 € | +4.5 % | 100 | 3 | 10.9 % | vivant |
-| 30 | #257 Élan ↓ 🎓 (ADA) | Altcoins | 52.21 € | +4.4 % | 96 | 4 | 10.9 % | vivant |
-| 31 | #314 Élan ↓ 🎓 (SOL) | Cryptos principales | 51.99 € | +4.0 % | 100 | 0 | 1.9 % | vivant |
-| 32 | #277 Élan ↓ 🎓 (ETH) | Cryptos principales | 51.91 € | +3.8 % | 61 | 8 | 14.2 % | vivant |
-| 33 | #313 Élan ↓ 🎓 (SOL) | Cryptos principales | 51.84 € | +3.7 % | 100 | 0 | 1.9 % | vivant |
-| 34 | #209 Élan ↓ (ARGENT) | Matières premières | 51.68 € | +3.4 % | 47 | 9 | 11.1 % | vivant |
-| 35 | #258 Cassure de plus haut ↓ (LINK) | Altcoins | 51.66 € | +3.3 % | 65 | 9 | 10.0 % | vivant |
-| 36 | #317 Élan ↓ 🎓 (ARGENT) | Matières premières | 51.61 € | +3.2 % | 100 | 0 | 0.9 % | vivant |
-| 37 | #232 Cassure de plus haut ↓ (LINK) | Altcoins | 51.57 € | +3.1 % | 52 | 11 | 9.6 % | vivant |
-| 38 | #228 Élan ↓ 🎓 (ETH) | Cryptos principales | 51.54 € | +3.1 % | 58 | 10 | 11.3 % | vivant |
-| 39 | #220 Élan ↓ 🎓 (ETH) | Cryptos principales | 51.50 € | +3.0 % | 40 | 12 | 11.3 % | vivant |
-| 40 | #130 Élan ↓ 🎓 (ARGENT) | Matières premières | 51.31 € | +2.6 % | 3 | 15 | 14.7 % | vivant |
-| 41 | #93 Cassure de plus haut ↓ (WTI) | Matières premières | 51.25 € | +2.5 % | 39 | 16 | 8.7 % | vivant |
-| 42 | #269 Cassure de plus haut ↓ (LINK) | Altcoins | 50.92 € | +1.8 % | 68 | 7 | 9.9 % | vivant |
-| 43 | #295 Élan ↓ (DOT) | Altcoins | 50.88 € | +1.8 % | 56 | 5 | 12.7 % | vivant |
-| 44 | #312 Élan ↓ (DOGE) | Altcoins | 50.85 € | +1.7 % | 100 | 0 | 2.3 % | vivant |
-| 45 | #250 Élan ↓ 🎓 (QQQ) | Actions | 50.82 € | +1.6 % | 99 | 1 | 2.4 % | vivant |
-| 46 | #92 Élan ↓ (ARGENT) | Matières premières | 50.72 € | +1.4 % | 1 | 16 | 14.7 % | vivant |
-| 47 | #288 Cassure de plus haut ↓ (LINK) | Altcoins | 50.62 € | +1.2 % | 68 | 5 | 9.3 % | vivant |
-| 48 | #43 Acheteur de creux (AAPL) | Actions | 50.54 € | +1.1 % | 121 | 3 | 4.1 % | vivant |
-| 49 | #279 Cassure de plus haut ↓ (ETH) | Cryptos principales | 50.52 € | +1.0 % | 73 | 5 | 11.6 % | vivant |
-| 50 | #168 Cassure de plus haut ↓ (WTI) | Matières premières | 50.52 € | +1.0 % | 63 | 11 | 6.2 % | vivant |
-| 51 | #283 Cassure de plus haut ↓ (MSFT) | Actions | 50.48 € | +1.0 % | 89 | 1 | 3.2 % | vivant |
-| 52 | #251 Cassure de plus haut ↓ (LINK) | Altcoins | 50.35 € | +0.7 % | 41 | 10 | 10.0 % | vivant |
-| 53 | #124 Élan ↓ 🎓 (QQQ) | Actions | 50.33 € | +0.7 % | 73 | 5 | 6.2 % | vivant |
-| 54 | #300 Chasseur RSI ↕ (ARGENT) | Matières premières | 50.30 € | +0.6 % | 51 | 11 | 5.7 % | vivant |
-| 55 | #290 Élan ↓ 🎓 (ARGENT) | Matières premières | 50.23 € | +0.5 % | 44 | 4 | 8.7 % | vivant |
-| 56 | #203 Lecteur d'actus (XRP) | Altcoins | 50.13 € | +0.3 % | 91 | 2 | 4.2 % | vivant |
-| 57 | #194 Cassure de plus haut ↓ (WTI) | Matières premières | 50.08 € | +0.2 % | 60 | 11 | 6.8 % | vivant |
-| 58 | #122 Cassure de plus haut 🎓 (TSLA) | Actions | 50.00 € | +0.0 % | 63 | 4 | 10.4 % | vivant |
-| 59 | #284 Cassure de plus haut 🎓 (TSLA) | Actions | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
-| 60 | #285 Élan ↓ 🎓 (WTI) | Matières premières | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
-| 61 | #297 Lecteur d'actus (SPY) | Actions | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
-| 62 | #299 Cassure de plus haut 🎓 (TSLA) | Actions | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
-| 63 | #307 Lecteur d'actus (XRP) | Altcoins | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
-| 64 | #310 Élan ↓ 🎓 (SOL) | Cryptos principales | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
-| 65 | #316 Élan ↓ (DOT) | Altcoins | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
-| 66 | #311 Élan ↓ 🎓 (SOL) | Cryptos principales | 49.94 € | -0.1 % | 88 | 2 | 2.4 % | vivant |
-| 67 | #252 Acheteur de creux (AAPL) | Actions | 49.78 € | -0.4 % | 104 | 1 | 1.8 % | vivant |
-| 68 | #235 Cassure de plus haut 🎓 (TSLA) | Actions | 49.77 € | -0.5 % | 68 | 3 | 7.8 % | vivant |
-| 69 | #301 Élan ↓ 🎓 (SOL) | Cryptos principales | 49.63 € | -0.7 % | 41 | 8 | 11.3 % | vivant |
-| 70 | #229 Cassure de plus haut ↓ (WTI) | Matières premières | 49.57 € | -0.9 % | 63 | 8 | 6.9 % | vivant |
-| 71 | #174 Lecteur d'actus (BTC) | Cryptos principales | 49.55 € | -0.9 % | 91 | 1 | 4.1 % | vivant |
-| 72 | #158 Cassure de plus haut ↓ (WTI) | Matières premières | 49.47 € | -1.1 % | 36 | 11 | 8.6 % | vivant |
-| 73 | #315 Cassure de plus haut (BRENT) | Matières premières | 49.46 € | -1.1 % | 89 | 1 | 1.5 % | vivant |
-| 74 | #276 Élan ↓ (ARGENT) | Matières premières | 49.45 € | -1.1 % | 34 | 6 | 10.9 % | vivant |
-| 75 | #145 Cassure de plus haut ↓ (WTI) | Matières premières | 49.43 € | -1.1 % | 34 | 14 | 8.7 % | vivant |
-| 76 | #245 Cassure de plus haut ↓ (LINK) | Altcoins | 49.41 € | -1.2 % | 32 | 10 | 9.9 % | vivant |
-| 77 | #247 Acheteur de creux (AAPL) | Actions | 49.34 € | -1.3 % | 100 | 0 | 1.3 % | vivant |
-| 78 | #219 Cassure de plus haut ↓ (WTI) | Matières premières | 49.31 € | -1.4 % | 55 | 9 | 7.3 % | vivant |
-| 79 | #306 Élan ↓ (ARGENT) | Matières premières | 49.30 € | -1.4 % | 45 | 4 | 6.4 % | vivant |
-| 80 | #218 Cassure de plus haut 🎓 (TSLA) | Actions | 49.13 € | -1.7 % | 56 | 4 | 6.5 % | vivant |
-| 81 | #286 Élan ↓ (ARGENT) | Matières premières | 49.05 € | -1.9 % | 29 | 5 | 8.9 % | vivant |
-| 82 | #298 Actus + tendance (QQQ) | Actions | 49.00 € | -2.0 % | 80 | 1 | 2.0 % | vivant |
-| 83 | #308 Acheteur de creux (AAPL) | Actions | 48.98 € | -2.0 % | 100 | 0 | 2.1 % | vivant |
-| 84 | #238 Acheteur de creux (SPY) | Actions | 48.93 € | -2.1 % | 105 | 2 | 3.6 % | vivant |
-| 85 | #208 Cassure de plus haut ↓ (WTI) | Matières premières | 48.77 € | -2.5 % | 49 | 9 | 4.4 % | vivant |
-| 86 | #309 Élan ↓ 🎓 (ETH) | Cryptos principales | 48.53 € | -2.9 % | 60 | 1 | 4.2 % | vivant |
-| 87 | #305 Élan ↓ (DOT) | Altcoins | 48.53 € | -2.9 % | 71 | 2 | 5.9 % | vivant |
-| 88 | #217 Actus + tendance (ETH) | Cryptos principales | 48.52 € | -3.0 % | 70 | 1 | 3.5 % | vivant |
-| 89 | #244 Acheteur de creux (AAPL) | Actions | 48.47 € | -3.1 % | 100 | 0 | 3.6 % | vivant |
-| 90 | #246 Acheteur de creux (AAPL) | Actions | 48.47 € | -3.1 % | 100 | 0 | 3.6 % | vivant |
-| 91 | #190 Cassure de plus haut ↓ (LINK) | Altcoins | 48.33 € | -3.3 % | 13 | 13 | 12.1 % | vivant |
-| 92 | #249 Élan ↓ (ARGENT) | Matières premières | 48.30 € | -3.4 % | 4 | 8 | 9.5 % | vivant |
-| 93 | #40 Cassure de plus haut (TSLA) | Actions | 48.28 € | -3.4 % | 30 | 5 | 10.4 % | vivant |
-| 94 | #221 Élan ↓ 🎓 (QQQ) | Actions | 48.28 € | -3.4 % | 39 | 3 | 7.8 % | vivant |
-| 95 | #275 Acheteur de creux (SPY) | Actions | 48.19 € | -3.6 % | 100 | 0 | 3.6 % | vivant |
-| 96 | #289 Acheteur de creux (WTI) | Matières premières | 48.02 € | -4.0 % | 100 | 0 | 4.9 % | vivant |
+| 9 | #166 Élan ↓ 🎓 (ETH) | Cryptos principales | 55.02 € | +10.0 % | 96 | 13 | 11.4 % | vivant |
+| 10 | #282 Élan ↓ 🎓 (SOL) | Cryptos principales | 54.96 € | +9.9 % | 122 | 4 | 9.6 % | vivant |
+| 11 | #227 Cassure de plus haut ↓ (LINK) | Altcoins | 54.90 € | +9.8 % | 115 | 8 | 10.4 % | vivant |
+| 12 | #78 Élan ↓ (DOT) | Altcoins | 54.83 € | +9.7 % | 41 | 12 | 12.5 % | vivant |
+| 13 | #268 Élan ↓ 🎓 (SOL) | Cryptos principales | 54.42 € | +8.8 % | 42 | 11 | 12.5 % | vivant |
+| 14 | #280 Élan ↓ 🎓 (SOL) | Cryptos principales | 54.35 € | +8.7 % | 54 | 11 | 11.6 % | vivant |
+| 15 | #265 Élan ↓ (XRP) | Altcoins | 54.34 € | +8.7 % | 101 | 2 | 10.9 % | vivant |
+| 16 | #281 Élan ↓ (DOT) | Altcoins | 54.14 € | +8.3 % | 92 | 4 | 9.8 % | vivant |
+| 17 | #293 Élan ↓ (DOT) | Altcoins | 54.04 € | +8.1 % | 100 | 3 | 12.5 % | vivant |
+| 18 | #278 Élan ↓ 🎓 (ETH) | Cryptos principales | 53.67 € | +7.3 % | 106 | 6 | 8.2 % | vivant |
+| 19 | #83 Parier sur la baisse et garder (SPY) (témoin) | Actions | 53.64 € | +7.3 % | ∞ | 0 | 6.1 % | vivant |
+| 20 | #181 Élan ↓ 🎓 (ETH) | Cryptos principales | 53.47 € | +6.9 % | 44 | 13 | 11.0 % | vivant |
+| 21 | #262 Élan ↓ 🎓 (ETH) | Cryptos principales | 53.39 € | +6.8 % | 95 | 6 | 11.4 % | vivant |
+| 22 | #314 Élan ↓ 🎓 (SOL) | Cryptos principales | 53.34 € | +6.7 % | 100 | 0 | 1.9 % | vivant |
+| 23 | #93 Cassure de plus haut ↓ (WTI) | Matières premières | 53.29 € | +6.6 % | 39 | 16 | 8.7 % | vivant |
+| 24 | #313 Élan ↓ 🎓 (SOL) | Cryptos principales | 53.19 € | +6.4 % | 100 | 0 | 1.9 % | vivant |
+| 25 | #258 Cassure de plus haut ↓ (LINK) | Altcoins | 52.98 € | +6.0 % | 65 | 9 | 10.0 % | vivant |
+| 26 | #232 Cassure de plus haut ↓ (LINK) | Altcoins | 52.89 € | +5.8 % | 52 | 11 | 9.6 % | vivant |
+| 27 | #237 Élan ↓ 🎓 (ETH) | Cryptos principales | 52.88 € | +5.8 % | 78 | 9 | 10.0 % | vivant |
+| 28 | #162 Élan ↓ (ARGENT) | Matières premières | 52.81 € | +5.6 % | 57 | 16 | 9.2 % | vivant |
+| 29 | #243 Cassure de plus haut 🎓 (TSLA) | Actions | 52.77 € | +5.5 % | 128 | 1 | 3.0 % | vivant |
+| 30 | #291 Élan ↓ 🎓 (SOL) | Cryptos principales | 52.71 € | +5.4 % | 77 | 10 | 11.6 % | vivant |
+| 31 | #226 Élan ↓ (ARGENT) | Matières premières | 52.63 € | +5.3 % | 103 | 8 | 9.2 % | vivant |
+| 32 | #168 Cassure de plus haut ↓ (WTI) | Matières premières | 52.53 € | +5.1 % | 63 | 11 | 6.2 % | vivant |
+| 33 | #277 Élan ↓ 🎓 (ETH) | Cryptos principales | 52.45 € | +4.9 % | 61 | 8 | 14.2 % | vivant |
+| 34 | #271 Élan ↓ 🎓 (ADA) | Altcoins | 52.42 € | +4.8 % | 100 | 3 | 10.9 % | vivant |
+| 35 | #269 Cassure de plus haut ↓ (LINK) | Altcoins | 52.22 € | +4.4 % | 68 | 7 | 9.9 % | vivant |
+| 36 | #257 Élan ↓ 🎓 (ADA) | Altcoins | 52.21 € | +4.4 % | 96 | 4 | 10.9 % | vivant |
+| 37 | #228 Élan ↓ 🎓 (ETH) | Cryptos principales | 52.07 € | +4.1 % | 58 | 10 | 11.3 % | vivant |
+| 38 | #194 Cassure de plus haut ↓ (WTI) | Matières premières | 52.07 € | +4.1 % | 60 | 11 | 6.8 % | vivant |
+| 39 | #220 Élan ↓ 🎓 (ETH) | Cryptos principales | 52.04 € | +4.1 % | 40 | 12 | 11.3 % | vivant |
+| 40 | #288 Cassure de plus haut ↓ (LINK) | Altcoins | 51.91 € | +3.8 % | 68 | 5 | 9.3 % | vivant |
+| 41 | #312 Élan ↓ (DOGE) | Altcoins | 51.79 € | +3.6 % | 100 | 0 | 2.3 % | vivant |
+| 42 | #251 Cassure de plus haut ↓ (LINK) | Altcoins | 51.63 € | +3.3 % | 41 | 10 | 10.0 % | vivant |
+| 43 | #215 Élan ↓ 🎓 (ARGENT) | Matières premières | 51.55 € | +3.1 % | 93 | 9 | 9.9 % | vivant |
+| 44 | #229 Cassure de plus haut ↓ (WTI) | Matières premières | 51.54 € | +3.1 % | 63 | 8 | 6.9 % | vivant |
+| 45 | #158 Cassure de plus haut ↓ (WTI) | Matières premières | 51.44 € | +2.9 % | 36 | 11 | 8.6 % | vivant |
+| 46 | #145 Cassure de plus haut ↓ (WTI) | Matières premières | 51.40 € | +2.8 % | 34 | 14 | 8.7 % | vivant |
+| 47 | #311 Élan ↓ 🎓 (SOL) | Cryptos principales | 51.32 € | +2.6 % | 88 | 2 | 2.4 % | vivant |
+| 48 | #219 Cassure de plus haut ↓ (WTI) | Matières premières | 51.27 € | +2.5 % | 55 | 9 | 7.3 % | vivant |
+| 49 | #279 Cassure de plus haut ↓ (ETH) | Cryptos principales | 51.06 € | +2.1 % | 73 | 5 | 11.6 % | vivant |
+| 50 | #301 Élan ↓ 🎓 (SOL) | Cryptos principales | 51.00 € | +2.0 % | 41 | 8 | 11.3 % | vivant |
+| 51 | #295 Élan ↓ (DOT) | Altcoins | 50.88 € | +1.8 % | 56 | 5 | 12.7 % | vivant |
+| 52 | #208 Cassure de plus haut ↓ (WTI) | Matières premières | 50.72 € | +1.4 % | 49 | 9 | 4.4 % | vivant |
+| 53 | #245 Cassure de plus haut ↓ (LINK) | Altcoins | 50.67 € | +1.3 % | 32 | 10 | 9.9 % | vivant |
+| 54 | #283 Cassure de plus haut ↓ (MSFT) | Actions | 50.61 € | +1.2 % | 89 | 1 | 3.2 % | vivant |
+| 55 | #43 Acheteur de creux (AAPL) | Actions | 50.37 € | +0.7 % | 121 | 3 | 4.4 % | vivant |
+| 56 | #300 Chasseur RSI ↕ (ARGENT) | Matières premières | 50.31 € | +0.6 % | 42 | 12 | 7.7 % | vivant |
+| 57 | #203 Lecteur d'actus (XRP) | Altcoins | 50.13 € | +0.3 % | 91 | 2 | 4.2 % | vivant |
+| 58 | #250 Élan ↓ 🎓 (QQQ) | Actions | 50.05 € | +0.1 % | 99 | 1 | 2.4 % | vivant |
+| 59 | #260 Élan ↓ (DOT) | Altcoins | 50.04 € | +0.1 % | 14 | 7 | 12.7 % | vivant |
+| 60 | #209 Élan ↓ (ARGENT) | Matières premières | 50.00 € | +0.0 % | 59 | 10 | 11.1 % | vivant |
+| 61 | #122 Cassure de plus haut 🎓 (TSLA) | Actions | 50.00 € | +0.0 % | 63 | 4 | 10.4 % | vivant |
+| 62 | #284 Cassure de plus haut 🎓 (TSLA) | Actions | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
+| 63 | #297 Lecteur d'actus (SPY) | Actions | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
+| 64 | #299 Cassure de plus haut 🎓 (TSLA) | Actions | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
+| 65 | #307 Lecteur d'actus (XRP) | Altcoins | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
+| 66 | #310 Élan ↓ 🎓 (SOL) | Cryptos principales | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
+| 67 | #316 Élan ↓ (DOT) | Altcoins | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
+| 68 | #318 Cassure de plus haut ↓ (MSFT) | Actions | 50.00 € | +0.0 % | 100 | 0 | 0.0 % | vivant |
+| 69 | #317 Élan ↓ 🎓 (ARGENT) | Matières premières | 49.82 € | -0.4 % | 106 | 1 | 4.1 % | vivant |
+| 70 | #235 Cassure de plus haut 🎓 (TSLA) | Actions | 49.77 € | -0.5 % | 68 | 3 | 7.8 % | vivant |
+| 71 | #252 Acheteur de creux (AAPL) | Actions | 49.61 € | -0.8 % | 104 | 1 | 2.7 % | vivant |
+| 72 | #190 Cassure de plus haut ↓ (LINK) | Altcoins | 49.60 € | -0.8 % | 13 | 13 | 12.1 % | vivant |
+| 73 | #124 Élan ↓ 🎓 (QQQ) | Actions | 49.56 € | -0.9 % | 73 | 5 | 6.2 % | vivant |
+| 74 | #174 Lecteur d'actus (BTC) | Cryptos principales | 49.55 € | -0.9 % | 91 | 1 | 4.1 % | vivant |
+| 75 | #130 Élan ↓ 🎓 (ARGENT) | Matières premières | 49.53 € | -0.9 % | 9 | 16 | 14.7 % | vivant |
+| 76 | #315 Cassure de plus haut (BRENT) | Matières premières | 49.46 € | -1.1 % | 89 | 1 | 1.5 % | vivant |
+| 77 | #285 Élan ↓ 🎓 (WTI) | Matières premières | 49.43 € | -1.1 % | 100 | 0 | 1.8 % | vivant |
+| 78 | #238 Acheteur de creux (SPY) | Actions | 49.33 € | -1.3 % | 105 | 2 | 3.7 % | vivant |
+| 79 | #290 Élan ↓ 🎓 (ARGENT) | Matières premières | 49.27 € | -1.5 % | 65 | 5 | 8.7 % | vivant |
+| 80 | #247 Acheteur de creux (AAPL) | Actions | 49.17 € | -1.7 % | 100 | 0 | 2.2 % | vivant |
+| 81 | #218 Cassure de plus haut 🎓 (TSLA) | Actions | 49.13 € | -1.7 % | 56 | 4 | 6.5 % | vivant |
+| 82 | #309 Élan ↓ 🎓 (ETH) | Cryptos principales | 49.04 € | -1.9 % | 60 | 1 | 4.2 % | vivant |
+| 83 | #298 Actus + tendance (QQQ) | Actions | 49.00 € | -2.0 % | 80 | 1 | 2.0 % | vivant |
+| 84 | #92 Élan ↓ (ARGENT) | Matières premières | 48.96 € | -2.1 % | 7 | 17 | 14.7 % | vivant |
+| 85 | #308 Acheteur de creux (AAPL) | Actions | 48.81 € | -2.4 % | 100 | 0 | 2.9 % | vivant |
+| 86 | #195 Cassure de plus haut ↓ (LINK) | Altcoins | 48.72 € | -2.6 % | 4 | 13 | 12.2 % | vivant |
+| 87 | #275 Acheteur de creux (SPY) | Actions | 48.58 € | -2.8 % | 100 | 0 | 3.8 % | vivant |
+| 88 | #305 Élan ↓ (DOT) | Altcoins | 48.53 € | -2.9 % | 71 | 2 | 5.9 % | vivant |
+| 89 | #217 Actus + tendance (ETH) | Cryptos principales | 48.52 € | -3.0 % | 70 | 1 | 3.5 % | vivant |
+| 90 | #244 Acheteur de creux (AAPL) | Actions | 48.31 € | -3.4 % | 100 | 0 | 4.4 % | vivant |
+| 91 | #246 Acheteur de creux (AAPL) | Actions | 48.31 € | -3.4 % | 100 | 0 | 4.4 % | vivant |
+| 92 | #40 Cassure de plus haut (TSLA) | Actions | 48.28 € | -3.4 % | 30 | 5 | 10.4 % | vivant |
+| 93 | #286 Élan ↓ (ARGENT) | Matières premières | 48.23 € | -3.5 % | 44 | 6 | 8.9 % | vivant |
+| 94 | #276 Élan ↓ (ARGENT) | Matières premières | 48.07 € | -3.9 % | 47 | 7 | 10.9 % | vivant |
+| 95 | #306 Élan ↓ (ARGENT) | Matières premières | 47.80 € | -4.4 % | 57 | 5 | 6.4 % | vivant |
+| 96 | #236 Cassure de plus haut ↓ (ETH) | Cryptos principales | 47.75 € | -4.5 % | 0 | 10 | 13.6 % | vivant |
 | 97 | #15 Lecteur d'actus (BTC) | Cryptos principales | 47.72 € | -4.6 % | 54 | 2 | 7.0 % | vivant |
-| 98 | #195 Cassure de plus haut ↓ (LINK) | Altcoins | 47.47 € | -5.1 % | 4 | 13 | 12.2 % | vivant |
-| 99 | #294 Élan ↓ (ARGENT) | Matières premières | 47.28 € | -5.4 % | 14 | 4 | 9.7 % | vivant |
-| 100 | #231 Cassure de plus haut 🎓 (AVAX) | Altcoins | 47.27 € | -5.5 % | 28 | 11 | 11.3 % | vivant |
-| 101 | #236 Cassure de plus haut ↓ (ETH) | Cryptos principales | 47.24 € | -5.5 % | 0 | 10 | 13.6 % | vivant |
-| 102 | #46 Explosion de volatilité (TSLA) | Actions | 47.17 € | -5.7 % | 21 | 10 | 6.7 % | vivant |
-| 103 | #225 Cassure de plus haut 🎓 (AVAX) | Altcoins | 47.11 € | -5.8 % | 29 | 9 | 12.1 % | vivant |
-| 104 | #86 Cassure de plus haut ↓ (MSFT) | Actions | 46.63 € | -6.7 % | 8 | 7 | 9.1 % | vivant |
+| 98 | #221 Élan ↓ 🎓 (QQQ) | Actions | 47.55 € | -4.9 % | 39 | 3 | 7.8 % | vivant |
+| 99 | #46 Explosion de volatilité (TSLA) | Actions | 47.17 € | -5.7 % | 21 | 10 | 6.7 % | vivant |
+| 100 | #225 Cassure de plus haut 🎓 (AVAX) | Altcoins | 47.11 € | -5.8 % | 29 | 9 | 12.1 % | vivant |
+| 101 | #289 Acheteur de creux (WTI) | Matières premières | 46.85 € | -6.3 % | 43 | 1 | 8.7 % | vivant |
+| 102 | #86 Cassure de plus haut ↓ (MSFT) | Actions | 46.75 € | -6.5 % | 8 | 7 | 9.1 % | vivant |
+| 103 | #231 Cassure de plus haut 🎓 (AVAX) | Altcoins | 46.71 € | -6.6 % | 28 | 11 | 12.4 % | vivant |
+| 104 | #249 Élan ↓ (ARGENT) | Matières premières | 46.70 € | -6.6 % | 13 | 9 | 9.5 % | vivant |
 | 105 | #42 Élan (QQQ) | Actions | 46.56 € | -6.9 % | 14 | 7 | 9.7 % | vivant |
 | 106 | #48 Actus + tendance (QQQ) | Actions | 46.52 € | -7.0 % | 7 | 7 | 8.5 % | vivant |
-| 107 | #263 Actus + tendance (BRENT) | Matières premières | 46.13 € | -7.7 % | 10 | 7 | 10.3 % | vivant |
-| 108 | #33 Acheter et garder (SPY) (témoin) | Actions | 46.06 € | -7.9 % | ∞ | 0 | 10.3 % | vivant |
+| 107 | #33 Acheter et garder (SPY) (témoin) | Actions | 46.44 € | -7.1 % | ∞ | 0 | 10.3 % | vivant |
+| 108 | #263 Actus + tendance (BRENT) | Matières premières | 46.13 € | -7.7 % | 10 | 7 | 10.3 % | vivant |
 | 109 | #223 Cassure de plus haut 🎓 (AVAX) | Altcoins | 45.83 € | -8.3 % | 4 | 11 | 12.1 % | vivant |
-| 110 | #37 Chasseur RSI (AAPL) | Actions | 44.68 € | -10.6 % | 5 | 11 | 10.7 % | vivant |
-| 111 | #49 Acheter et garder (WTI) (témoin) | Matières premières | 39.21 € | -21.6 % | ∞ | 0 | 23.0 % | vivant |
-| 112 | #34 Pile ou face (QQQ) (témoin) | Actions | 37.43 € | -25.1 % | ∞ | 17 | 26.0 % | vivant |
-| 113 | #17 Acheter et garder (XRP) (témoin) | Altcoins | 32.28 € | -35.4 % | ∞ | 0 | 46.0 % | vivant |
-| 114 | #01 Acheter et garder (BTC) (témoin) | Cryptos principales | 31.32 € | -37.4 % | ∞ | 0 | 46.9 % | vivant |
-| 115 | #50 Pile ou face (BRENT) (témoin) | Matières premières | 25.41 € | -49.2 % | ∞ | 52 | 50.1 % | vivant |
-| 116 | #18 Pile ou face (ADA) (témoin) | Altcoins | 23.34 € | -53.3 % | ∞ | 80 | 54.4 % | vivant |
-| 117 | #02 Pile ou face (ETH) (témoin) | Cryptos principales | 20.68 € | -58.6 % | ∞ | 80 | 58.8 % | vivant |
+| 110 | #294 Élan ↓ (ARGENT) | Matières premières | 45.62 € | -8.8 % | 16 | 5 | 10.8 % | vivant |
+| 111 | #49 Acheter et garder (WTI) (témoin) | Matières premières | 37.61 € | -24.8 % | ∞ | 0 | 26.0 % | vivant |
+| 112 | #34 Pile ou face (QQQ) (témoin) | Actions | 37.56 € | -24.9 % | ∞ | 17 | 26.4 % | vivant |
+| 113 | #17 Acheter et garder (XRP) (témoin) | Altcoins | 31.59 € | -36.8 % | ∞ | 0 | 46.0 % | vivant |
+| 114 | #01 Acheter et garder (BTC) (témoin) | Cryptos principales | 30.99 € | -38.0 % | ∞ | 0 | 46.9 % | vivant |
+| 115 | #50 Pile ou face (BRENT) (témoin) | Matières premières | 24.36 € | -51.3 % | ∞ | 53 | 52.0 % | vivant |
+| 116 | #18 Pile ou face (ADA) (témoin) | Altcoins | 23.20 € | -53.6 % | ∞ | 82 | 54.4 % | vivant |
+| 117 | #02 Pile ou face (ETH) (témoin) | Cryptos principales | 20.22 € | -59.6 % | ∞ | 82 | 59.6 % | vivant |
 | 118 | #272 Élan ↓ (BTC) | Cryptos principales | 49.52 € | -1.0 % | 0 | 9 | 17.6 % | ☠ points de vie à zéro |
 | 119 | #77 Croisement EMA ↓ (DOGE) | Altcoins | 49.18 € | -1.6 % | 0 | 21 | 11.4 % | ☠ points de vie à zéro |
 | 120 | #72 Cassure de plus haut ↓ (ETH) | Cryptos principales | 49.18 € | -1.6 % | 0 | 14 | 17.9 % | ☠ points de vie à zéro |
@@ -293,37 +293,40 @@ _Mis à jour le 11/12 01:15 UTC · 50 € virtuels par bot · argent fictif_
 | 287 | #14 Explosion de volatilité (SOL) | Cryptos principales | 44.07 € | -11.9 % | 0 | 8 | 12.0 % | ☠ points de vie à zéro |
 | 288 | #253 Explosion de volatilité (AVAX) | Altcoins | 44.07 € | -11.9 % | 0 | 13 | 12.6 % | ☠ points de vie à zéro |
 | 289 | #108 Élan 🎓 (BTC) | Cryptos principales | 44.06 € | -11.9 % | 0 | 7 | 12.8 % | ☠ points de vie à zéro |
-| 290 | #06 Retour Bollinger (BTC) | Cryptos principales | 44.03 € | -11.9 % | 0 | 10 | 11.9 % | ☠ points de vie à zéro |
-| 291 | #36 Croisement EMA (QQQ) | Actions | 44.01 € | -12.0 % | 0 | 6 | 12.0 % | ☠ points de vie à zéro |
-| 292 | #105 Élan (ARGENT) | Matières premières | 44.00 € | -12.0 % | 0 | 5 | 13.3 % | ☠ points de vie à zéro |
-| 293 | #182 Cassure de plus haut ↓ (BTC) | Cryptos principales | 44.00 € | -12.0 % | 0 | 7 | 15.3 % | ☠ points de vie à zéro |
-| 294 | #222 Croisement EMA ↕ (TSLA) | Actions | 43.99 € | -12.0 % | 0 | 2 | 12.8 % | ☠ points de vie à zéro |
-| 295 | #132 Cassure de plus haut (AVAX) | Altcoins | 43.97 € | -12.1 % | 0 | 7 | 16.1 % | ☠ points de vie à zéro |
-| 296 | #234 Croisement EMA ↕ (TSLA) | Actions | 43.91 € | -12.2 % | 0 | 3 | 12.2 % | ☠ points de vie à zéro |
-| 297 | #39 Cassure Bollinger (MSFT) | Actions | 43.88 € | -12.2 % | 0 | 9 | 12.4 % | ☠ points de vie à zéro |
-| 298 | #114 Élan 🎓 (DOT) | Altcoins | 43.88 € | -12.2 % | 0 | 3 | 12.8 % | ☠ points de vie à zéro |
-| 299 | #08 Cassure de plus haut (SOL) | Cryptos principales | 43.85 € | -12.3 % | 0 | 7 | 12.3 % | ☠ points de vie à zéro |
-| 300 | #292 Explosion de volatilité (AVAX) | Altcoins | 43.81 € | -12.4 % | 0 | 11 | 12.5 % | ☠ points de vie à zéro |
-| 301 | #198 Cassure Bollinger (LINK) | Altcoins | 43.80 € | -12.4 % | 0 | 12 | 13.0 % | ☠ points de vie à zéro |
-| 302 | #165 Retour Bollinger (BTC) | Cryptos principales | 43.56 € | -12.9 % | 0 | 13 | 13.2 % | ☠ points de vie à zéro |
-| 303 | #127 Chasseur RSI 🎓 (WTI) | Matières premières | 43.50 € | -13.0 % | 0 | 9 | 13.2 % | ☠ points de vie à zéro |
-| 304 | #133 Chasseur RSI 🎓 (WTI) | Matières premières | 43.50 € | -13.0 % | 0 | 9 | 13.2 % | ☠ points de vie à zéro |
-| 305 | #157 Écart statistique (OR) | Matières premières | 43.49 € | -13.0 % | 0 | 9 | 13.0 % | ☠ points de vie à zéro |
-| 306 | #115 Chasseur RSI 🎓 (LINK) | Altcoins | 43.39 € | -13.2 % | 0 | 8 | 14.6 % | ☠ points de vie à zéro |
-| 307 | #240 Acheteur de creux (SOL) | Cryptos principales | 43.34 € | -13.3 % | 0 | 4 | 12.9 % | ☠ points de vie à zéro |
-| 308 | #164 Croisement EMA ↕ (BRENT) | Matières premières | 43.32 € | -13.4 % | 0 | 8 | 13.7 % | ☠ points de vie à zéro |
-| 309 | #163 Élan ↓ (NVDA) | Actions | 43.28 € | -13.4 % | 0 | 6 | 21.7 % | ☠ points de vie à zéro |
-| 310 | #28 Tendance + RSI (DOT) | Altcoins | 43.25 € | -13.5 % | 0 | 9 | 13.5 % | ☠ points de vie à zéro |
-| 311 | #266 MACD ↕ (BTC) | Cryptos principales | 43.17 € | -13.7 % | 0 | 16 | 13.9 % | ☠ points de vie à zéro |
-| 312 | #270 Acheteur de creux (SOL) | Cryptos principales | 42.74 € | -14.5 % | 0 | 2 | 14.5 % | ☠ points de vie à zéro |
-| 313 | #97 Écart statistique (LINK) | Altcoins | 42.65 € | -14.7 % | 0 | 11 | 14.7 % | ☠ points de vie à zéro |
-| 314 | #99 Lecteur d'actus (XRP) | Altcoins | 42.58 € | -14.8 % | 0 | 2 | 16.6 % | ☠ points de vie à zéro |
-| 315 | #138 Chasseur RSI 🎓 (LINK) | Altcoins | 42.17 € | -15.7 % | 0 | 6 | 17.9 % | ☠ points de vie à zéro |
-| 316 | #106 Lecteur d'actus (XRP) | Altcoins | 41.94 € | -16.1 % | 0 | 3 | 16.6 % | ☠ points de vie à zéro |
-| 317 | #255 Élan (ADA) | Altcoins | 40.87 € | -18.3 % | 0 | 4 | 18.3 % | ☠ points de vie à zéro |
+| 290 | #37 Chasseur RSI (AAPL) | Actions | 44.05 € | -11.9 % | 0 | 12 | 11.9 % | ☠ points de vie à zéro |
+| 291 | #06 Retour Bollinger (BTC) | Cryptos principales | 44.03 € | -11.9 % | 0 | 10 | 11.9 % | ☠ points de vie à zéro |
+| 292 | #36 Croisement EMA (QQQ) | Actions | 44.01 € | -12.0 % | 0 | 6 | 12.0 % | ☠ points de vie à zéro |
+| 293 | #105 Élan (ARGENT) | Matières premières | 44.00 € | -12.0 % | 0 | 5 | 13.3 % | ☠ points de vie à zéro |
+| 294 | #182 Cassure de plus haut ↓ (BTC) | Cryptos principales | 44.00 € | -12.0 % | 0 | 7 | 15.3 % | ☠ points de vie à zéro |
+| 295 | #222 Croisement EMA ↕ (TSLA) | Actions | 43.99 € | -12.0 % | 0 | 2 | 12.8 % | ☠ points de vie à zéro |
+| 296 | #132 Cassure de plus haut (AVAX) | Altcoins | 43.97 € | -12.1 % | 0 | 7 | 16.1 % | ☠ points de vie à zéro |
+| 297 | #234 Croisement EMA ↕ (TSLA) | Actions | 43.91 € | -12.2 % | 0 | 3 | 12.2 % | ☠ points de vie à zéro |
+| 298 | #39 Cassure Bollinger (MSFT) | Actions | 43.88 € | -12.2 % | 0 | 9 | 12.4 % | ☠ points de vie à zéro |
+| 299 | #114 Élan 🎓 (DOT) | Altcoins | 43.88 € | -12.2 % | 0 | 3 | 12.8 % | ☠ points de vie à zéro |
+| 300 | #08 Cassure de plus haut (SOL) | Cryptos principales | 43.85 € | -12.3 % | 0 | 7 | 12.3 % | ☠ points de vie à zéro |
+| 301 | #292 Explosion de volatilité (AVAX) | Altcoins | 43.81 € | -12.4 % | 0 | 11 | 12.5 % | ☠ points de vie à zéro |
+| 302 | #198 Cassure Bollinger (LINK) | Altcoins | 43.80 € | -12.4 % | 0 | 12 | 13.0 % | ☠ points de vie à zéro |
+| 303 | #165 Retour Bollinger (BTC) | Cryptos principales | 43.56 € | -12.9 % | 0 | 13 | 13.2 % | ☠ points de vie à zéro |
+| 304 | #127 Chasseur RSI 🎓 (WTI) | Matières premières | 43.50 € | -13.0 % | 0 | 9 | 13.2 % | ☠ points de vie à zéro |
+| 305 | #133 Chasseur RSI 🎓 (WTI) | Matières premières | 43.50 € | -13.0 % | 0 | 9 | 13.2 % | ☠ points de vie à zéro |
+| 306 | #157 Écart statistique (OR) | Matières premières | 43.49 € | -13.0 % | 0 | 9 | 13.0 % | ☠ points de vie à zéro |
+| 307 | #115 Chasseur RSI 🎓 (LINK) | Altcoins | 43.39 € | -13.2 % | 0 | 8 | 14.6 % | ☠ points de vie à zéro |
+| 308 | #240 Acheteur de creux (SOL) | Cryptos principales | 43.34 € | -13.3 % | 0 | 4 | 12.9 % | ☠ points de vie à zéro |
+| 309 | #164 Croisement EMA ↕ (BRENT) | Matières premières | 43.32 € | -13.4 % | 0 | 8 | 13.7 % | ☠ points de vie à zéro |
+| 310 | #163 Élan ↓ (NVDA) | Actions | 43.28 € | -13.4 % | 0 | 6 | 21.7 % | ☠ points de vie à zéro |
+| 311 | #28 Tendance + RSI (DOT) | Altcoins | 43.25 € | -13.5 % | 0 | 9 | 13.5 % | ☠ points de vie à zéro |
+| 312 | #266 MACD ↕ (BTC) | Cryptos principales | 43.17 € | -13.7 % | 0 | 16 | 13.9 % | ☠ points de vie à zéro |
+| 313 | #270 Acheteur de creux (SOL) | Cryptos principales | 42.74 € | -14.5 % | 0 | 2 | 14.5 % | ☠ points de vie à zéro |
+| 314 | #97 Écart statistique (LINK) | Altcoins | 42.65 € | -14.7 % | 0 | 11 | 14.7 % | ☠ points de vie à zéro |
+| 315 | #99 Lecteur d'actus (XRP) | Altcoins | 42.58 € | -14.8 % | 0 | 2 | 16.6 % | ☠ points de vie à zéro |
+| 316 | #138 Chasseur RSI 🎓 (LINK) | Altcoins | 42.17 € | -15.7 % | 0 | 6 | 17.9 % | ☠ points de vie à zéro |
+| 317 | #106 Lecteur d'actus (XRP) | Altcoins | 41.94 € | -16.1 % | 0 | 3 | 16.6 % | ☠ points de vie à zéro |
+| 318 | #255 Élan (ADA) | Altcoins | 40.87 € | -18.3 % | 0 | 4 | 18.3 % | ☠ points de vie à zéro |
 
 ## Derniers événements
 
+- 11/12 16:45 · 🐣 #318 Cassure de plus haut ↓ (MSFT) remplace #37 Chasseur RSI (AAPL) (descendant de #283 Cassure de plus haut ↓ (MSFT), un des meilleurs de l'équipe)
+- 11/12 16:45 · ☠ #37 Chasseur RSI (AAPL) est mort : points de vie à zéro (finit à 44.05 €)
 - 10/12 07:45 · 🐣 #317 Élan ↓ 🎓 (ARGENT) remplace #287 Croisement EMA 🎓 (OR)
 - 10/12 07:45 · 🐣 #316 Élan ↓ (DOT) remplace #264 Tendance + RSI (DOT) (descendant de #78 Élan ↓ (DOT), un des meilleurs de l'équipe)
 - 10/12 07:45 · 🐣 #315 Cassure de plus haut (BRENT) remplace #248 Élan ↓ (ARGENT)
@@ -337,5 +340,3 @@ _Mis à jour le 11/12 01:15 UTC · 50 € virtuels par bot · argent fictif_
 - 09/12 18:30 · ☠ #304 Élan ↓ 🎓 (SOL) est mort : points de vie à zéro (finit à 45.37 €)
 - 09/12 18:30 · ☠ #239 Élan ↓ 🎓 (ETH) est mort : points de vie à zéro (finit à 48.51 €)
 - 09/12 07:15 · 🎓 #304 Élan ↓ 🎓 (SOL) a compris qu'il perd à parier à la baisse quand le marché est plat et calme (0 gagnant(s) sur 4) : il évite cette situation pendant 3 jours
-- 09/12 07:00 · 🎓 #301 Élan ↓ 🎓 (SOL) a compris qu'il perd à parier à la baisse quand le marché est plat et calme (1 gagnant(s) sur 4) : il évite cette situation pendant 3 jours
-- 09/12 07:00 · 🎓 #291 Élan ↓ 🎓 (SOL) a compris qu'il perd à parier à la baisse quand le marché est plat et calme (1 gagnant(s) sur 4) : il évite cette situation pendant 3 jours
